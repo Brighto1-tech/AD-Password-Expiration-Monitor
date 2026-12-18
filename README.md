@@ -1,5 +1,7 @@
 # Active Directory Password Expiration Monitor (Portfolio Demo)
+## Dashboard Preview
 
+![Password Expiration Monitor Dashboard](dashboard-demo.png)
 A Windows PowerShell 5.1 / WPF dashboard demonstrating a proactive password-expiration monitoring workflow. **This public version uses fictional, locally generated data only.** It does not query Active Directory, connect to a company network, or modify accounts.
 
 ## Features
